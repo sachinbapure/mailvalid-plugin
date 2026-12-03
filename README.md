@@ -1,5 +1,6 @@
 # MailValid plugin
 
+<img src="logo.png" width="96" alt="MailValid logo">
 Email verification for AI agents. Check single addresses or whole lists for syntax, MX records, SMTP mailbox, catch-all, disposable and role-based addresses, so your agent only sends to emails that deliver.
 
 This plugin connects to MailValid's hosted MCP server (`https://mailvalid.io/chatgpt/mcp/`, streamable HTTP) and adds a `verify-emails` skill. It follows the [Agent Plugins](https://agent-plugins.org) format.

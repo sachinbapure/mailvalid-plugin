@@ -3,7 +3,7 @@
   "mcpServers": {
     "mailvalid": {
       "type": "streamable-http",
-      "url": "https://mailvalid.io/mcp/"
+      "url": "https://mailvalid.io/chatgpt/mcp/"
     }
   }
 }

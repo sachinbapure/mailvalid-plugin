@@ -7,4 +7,5 @@ description: Verify email addresses with MailValid before sending. Use when the 
 2. For a list, call `submit_bulk_verification` with the emails, then poll `get_bulk_job` with the returned job_id until it is complete. Summarize counts per status and list the invalid and risky addresses so the user can remove them.
 3. Before a large list, call `get_credit_balance` and tell the user how many credits the job may use. Each check costs 1 credit; unknown results are free.
 4. Use `list_bulk_jobs` to find earlier jobs and `cancel_bulk_job` to stop one the user no longer needs.
-5. If a tool says an API key is missing or invalid, ask the user to create a free key at https://mailvalid.io/dashboard/api-keys (100 free credits, no card) and add it to the MailValid server in Integrations as the `X-API-Key` header.
+5. If the user attached a CSV or text file, call `preview_email_file`, confirm the column and count with the user, then `verify_email_file`. Use `download_bulk_results` to give them a CSV of results.
+6. If a tool says the user is not signed in, ask them to choose Sign in on the MailValid server in Integrations. New accounts get 100 free credits, no card.

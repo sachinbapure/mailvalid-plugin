@@ -1,0 +1,11 @@
+{
+  "name": "mailvalid",
+  "version": "1.0.0",
+  "description": "Verify email addresses before you send: syntax, MX, SMTP mailbox, catch-all, disposable and role checks for one address or a whole list.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "mailvalid": {
+      "httpUrl": "https://mailvalid.io/chatgpt/mcp/"
+    }
+  }
+}

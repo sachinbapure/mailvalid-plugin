@@ -29,3 +29,10 @@ Free to start with 100 credits. Pay-as-you-go packs from $19 for 5,000 checks, c
 ## Support
 
 sachin@mailvalid.io · https://mailvalid.io/docs
+
+## Install
+
+- **Rakazo:** Integrations → + → From GitHub → `https://github.com/sachinbapure/mailvalid-plugin`
+- **Gemini CLI:** `gemini extensions install https://github.com/sachinbapure/mailvalid-plugin`, then `/mcp auth mailvalid` to sign in
+- **Cursor, Codex and other Agent Plugins apps:** add this repo as a plugin source
+- **Any MCP client:** add the remote server `https://mailvalid.io/chatgpt/mcp/` (OAuth sign-in)

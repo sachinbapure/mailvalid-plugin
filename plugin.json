@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "mailvalid",
+  "version": "1.0.0",
+  "description": "Verify email addresses before you send. Check one address or a whole list for syntax, MX, SMTP mailbox, catch-all, disposable and role addresses through MailValid's hosted MCP server.",
+  "author": { "name": "MailValid", "email": "sachin@mailvalid.io", "url": "https://mailvalid.io" },
+  "homepage": "https://mailvalid.io",
+  "repository": "https://github.com/sachinbapure/mailvalid-plugin",
+  "license": "MIT",
+  "keywords": ["email verification", "email validation", "deliverability", "bounce", "cold email", "lead lists", "mcp"]
+}

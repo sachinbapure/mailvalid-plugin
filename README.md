@@ -36,4 +36,5 @@ sachin@mailvalid.io · https://mailvalid.io/docs
 - **Rakazo:** Integrations → + → From GitHub → `https://github.com/sachinbapure/mailvalid-plugin`
 - **Gemini CLI:** `gemini extensions install https://github.com/sachinbapure/mailvalid-plugin`, then `/mcp auth mailvalid` to sign in
 - **Cursor, Codex and other Agent Plugins apps:** add this repo as a plugin source
-- **Any MCP client:** add the remote server `https://mailvalid.io/chatgpt/mcp/` (OAuth sign-in)
+- **Cline:** see [llms-install.md](llms-install.md) (remote server `https://mailvalid.io/mcp/` with your `X-API-Key`)
+- **Any MCP client:** add the remote server `https://mailvalid.io/chatgpt/mcp/` (OAuth sign-in), or `https://mailvalid.io/mcp/` with an `X-API-Key` header
